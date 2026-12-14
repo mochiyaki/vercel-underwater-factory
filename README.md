@@ -1,6 +1,6 @@
 # vercel-underwater-factory
 
-Summary
+Don't underestimate this tiny html, it's few hours' work from a robust mixture harness with multiple agents; a little summary below:
 - 20-agent parallel session via Factory
 - WebGPU calculation task (2-3 hours)
 - Vercel app deployment
